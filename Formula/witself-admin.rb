@@ -6,16 +6,16 @@ class WitselfAdmin < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.342/witself-admin_0.0.342_darwin_amd64.tar.gz"
-      sha256 "d33c18e2234811ac47db03d47ec3e035b8bdaf007b3623df5e48ccea005f4a76"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.343/witself-admin_0.0.343_darwin_amd64.tar.gz"
+      sha256 "fce87595a8be144117495f640b2d97480ce476c1be16c9d7b10936bcc7769704"
 
       define_method(:install) do
         bin.install "witself-admin"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.342/witself-admin_0.0.342_darwin_arm64.tar.gz"
-      sha256 "2f7b47e6af3c03291122ad5b80489fff7cedc3a03731f74bc50eb6cd0e01244b"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.343/witself-admin_0.0.343_darwin_arm64.tar.gz"
+      sha256 "87f550d8fe8def08a7018e92efa371d637c5c037ca2fec44d7e9cee132bc40a9"
 
       define_method(:install) do
         bin.install "witself-admin"
@@ -25,16 +25,16 @@ class WitselfAdmin < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.342/witself-admin_0.0.342_linux_amd64.tar.gz"
-      sha256 "a80d56bcda931ca083e5c5ee87498ad0c0a99080e73914f0266fd7b4cac89c07"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.343/witself-admin_0.0.343_linux_amd64.tar.gz"
+      sha256 "65335ebced0a28a59f0625edd31c752ae98198ea1e56d1fe4b4d49fd6111ca26"
 
       define_method(:install) do
         bin.install "witself-admin"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.342/witself-admin_0.0.342_linux_arm64.tar.gz"
-      sha256 "ae9f70e8e4b647756d137c8c9efcd625ff1d0ffb3c6140d5c5a7dee940209750"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.343/witself-admin_0.0.343_linux_arm64.tar.gz"
+      sha256 "62ea30ead139862904761ae81eea94475af04b4b7765c60374df3c214bb7440e"
 
       define_method(:install) do
         bin.install "witself-admin"

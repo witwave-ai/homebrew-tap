@@ -8,16 +8,16 @@ class WitselfInfra < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.342/witself-infra_0.0.342_darwin_amd64.tar.gz"
-      sha256 "8605b5a953a323e7e9f295f368d7b9538680ad10ff36af49e95bb843321ef25d"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.343/witself-infra_0.0.343_darwin_amd64.tar.gz"
+      sha256 "5a9f56dfefdad2db0ec20867ecaee0c2979fe49aa19d999a6b4ae16e3b61244a"
 
       define_method(:install) do
         bin.install "witself-infra"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.342/witself-infra_0.0.342_darwin_arm64.tar.gz"
-      sha256 "1d44c89c7d2f49e24a9d456099a6c300ce95d8d568df4f45183c3c55daa7c943"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.343/witself-infra_0.0.343_darwin_arm64.tar.gz"
+      sha256 "1ad129fbbd4ebde5a3e314342d84c294c271aa35558dc08d5f7be789f9a06abf"
 
       define_method(:install) do
         bin.install "witself-infra"
@@ -27,16 +27,16 @@ class WitselfInfra < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.342/witself-infra_0.0.342_linux_amd64.tar.gz"
-      sha256 "d17fe7dd65deb09ac54512ddb3a0344f22021302716c1d1057bb28e2e3de29af"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.343/witself-infra_0.0.343_linux_amd64.tar.gz"
+      sha256 "3e2e28a71f0e9d6333175e3af16f56ce573f2693bb9c171eed2dd763dc7017d1"
 
       define_method(:install) do
         bin.install "witself-infra"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.342/witself-infra_0.0.342_linux_arm64.tar.gz"
-      sha256 "6e2b9af2d11039bad3dc0df7b3f8bdd110154c9bd64f14a200129d1e33fea8ae"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.343/witself-infra_0.0.343_linux_arm64.tar.gz"
+      sha256 "e842cd56955dc2b50c67ea88c8146fa4e12e427c8fd5e031012da4d09bdb1354"
 
       define_method(:install) do
         bin.install "witself-infra"
