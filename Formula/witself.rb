@@ -6,8 +6,8 @@ class Witself < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.344/witself_0.0.344_darwin_amd64.tar.gz"
-      sha256 "6ad43ce03d7afd66b6b930d845255c8d00a1464667c21e5746ff88a683361ac8"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.345/witself_0.0.345_darwin_amd64.tar.gz"
+      sha256 "a48e11f61603a69bb4e664baa8ff31eef6291b45b33511bb53ee4ab3a1ad3f92"
 
       define_method(:install) do
         bin.install "witself"
@@ -15,8 +15,8 @@ class Witself < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.344/witself_0.0.344_darwin_arm64.tar.gz"
-      sha256 "efca9fd0584ec058ae40c06c2768f71d431e33370f66b74cda5181c4a9ff62d0"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.345/witself_0.0.345_darwin_arm64.tar.gz"
+      sha256 "95c0a9c2659bdd6a1ce4d7896a3f2e3fe16a565d42cd0871dc301a82a1f92269"
 
       define_method(:install) do
         bin.install "witself"
@@ -27,8 +27,8 @@ class Witself < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.344/witself_0.0.344_linux_amd64.tar.gz"
-      sha256 "0967397e27ee06305a7bc0b57965454b41a237a2026deeefe0610a08cccf899a"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.345/witself_0.0.345_linux_amd64.tar.gz"
+      sha256 "c71ad4624a8a52873b0744c4b0d070d2d9109871b6d0e2158bcbc6418569fad8"
 
       define_method(:install) do
         bin.install "witself"
@@ -36,8 +36,8 @@ class Witself < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/witwave-ai/witself/releases/download/v0.0.344/witself_0.0.344_linux_arm64.tar.gz"
-      sha256 "aad1a0f60ef6d47b7030e534a7ee3f09a582af69d6ff3e0ccfff90e09ae114fe"
+      url "https://github.com/witwave-ai/witself/releases/download/v0.0.345/witself_0.0.345_linux_arm64.tar.gz"
+      sha256 "24431fbf4b28d38968eb2edc04201b72023186b58e491cdba58e31832ffcb4c5"
 
       define_method(:install) do
         bin.install "witself"
